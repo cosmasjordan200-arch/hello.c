@@ -14,7 +14,6 @@ int main(void)
     printf("int size: %zu bytes\n", sizeof(short));
     printf("float size: %zu bytes\n", sizeof(float));
     printf("double size: %zu bytes\n", sizeof(double));
-    printf("char size: %zu bytes\n", sizeof(char));
     printf("Quantity: %d\n", quantity);
     printf("Price: %.3f\n", price);
     printf("Total: %.2f\n", total);
