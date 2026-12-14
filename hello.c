@@ -39,7 +39,15 @@ int main (void)
         scanf("%f", &celsius);
         float fahrenheit = (celsius * 9 / 5) + 32;
         printf("Temperature in Fahrenheit: %.2f\n", fahrenheit);
+
+        int length, width;
+        printf("Enter length and width of rectangle: ");
+        scanf("%d %d", &length, &width);
+        printf("Area of rectangle: %d\n", length * width);
+        printf("Perimeter of rectangle: %d\n", 2 * (length + width));
         
+
+
 
 
     return 0;
