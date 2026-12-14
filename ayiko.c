@@ -9,17 +9,11 @@ int main(void)
 
     printf("Enter quantity ");
     scanf("%d", &quantity);
-    printf("Enter Pizza price ");
-    scanf("%f", &Pizza_price);
-    printf("Enter restaurant rating ");
-    scanf("%lf", &restaurant_rating);
-    printf("Enter pizza size ");
-    scanf(" %c", &pizza_size);  
-
+    
+    printf("\n\n-----total bill-----\n");
     printf("Quantity: %d\n", quantity);
-    printf("Pizza price: %.2f\n", Pizza_price);
-    printf("Restaurant rating: %.2lf\n", restaurant_rating);
-    printf("Pizza size: %c\n", pizza_size);
+    printf("Price per pizza: %.2f\n", Pizza_price);
+    printf("Total bill: %.2f\n", quantity * Pizza_price);
 
     return 0;
 
