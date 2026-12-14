@@ -11,14 +11,21 @@ int main(void)
     char grade = 'C';
 
     printf("int size: %zu bytes\n", sizeof(short));
+    scanf("%d", &quantity);
     printf("float size: %zu bytes\n", sizeof(float));
+    scanf("%f", &price);
     printf("double size: %zu bytes\n", sizeof(double));
+    scanf("%lf", &total);
     printf("Quantity: %d\n", quantity);
+    scanf("%f", &price);
     printf("Price: %.3f\n", price);
+    scanf("%lf", &total);
     printf("Total: %.2f\n", total);
+    scanf(" %c", &grade);
     printf("Grade: %c\n", grade);
     scanf("%d", &quantity);
     return 0;
 
 }
+
 
