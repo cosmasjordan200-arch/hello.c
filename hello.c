@@ -27,12 +27,19 @@ int main (void)
         {printf("You are a minor.\n");}
 
         int first,second;
-        
+
         printf("Enter first number: ");
         scanf("%d", &first);
         printf("Enter second number: ");
         scanf("%d", &second);
         printf("Sum: %d\n", first + second);
+
+        float celsius;
+        printf("Enter temperature in Celsius: ");
+        scanf("%f", &celsius);
+        float fahrenheit = (celsius * 9 / 5) + 32;
+        printf("Temperature in Fahrenheit: %.2f\n", fahrenheit);
+        
 
 
     return 0;
