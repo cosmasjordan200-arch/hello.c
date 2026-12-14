@@ -16,6 +16,17 @@ int main (void)
     scanf("%f", &price_per_item);
 
     printf("Total cost: %.2f\n", items * price_per_item);
+
+    int age;
+    
+    printf("How old are you? ");
+    scanf("%d", &age);
+        if (age >= 18) 
+        {printf("You are an adult.\n");}
+        else
+        {printf("You are a minor.\n");}
+
+
     return 0;
 
 
