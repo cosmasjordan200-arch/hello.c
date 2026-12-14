@@ -9,7 +9,6 @@ int main(void)
     double total = quantity * price;
     // Char data type is used to store single characters. It can store both positive and negative.
     char grade = 'C';
-    scanf("%d %f %lf %c", &quantity, &price, &total, &grade);
 
     printf("int size: %zu bytes\n", sizeof(short));
     printf("float size: %zu bytes\n", sizeof(float));
@@ -18,6 +17,7 @@ int main(void)
     printf("Price: %.3f\n", price);
     printf("Total: %.2f\n", total);
     printf("Grade: %c\n", grade);
+    scanf("%d", &quantity);
     return 0;
 
 }
