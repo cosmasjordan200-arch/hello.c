@@ -1,6 +1,9 @@
 #include <stdio.h>
-int main()
+int main (void)
 {
-    int quantity = 0;
-    float price = 0.0;
-    double restaurant_rating = 399.5;
+    char choice;
+    printf("Choose a difficulty level(E for easy and H for hard): ");
+    scanf(" %c", &choice);
+    printf("You choice: %c\n", choice);
+    return 0;
+}

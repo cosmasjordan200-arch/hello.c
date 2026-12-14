@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main()
+int main(void)
 {
     int quantity = 0;
     float Pizza_price = 399.6f;
