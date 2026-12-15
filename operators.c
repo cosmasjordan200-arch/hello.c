@@ -13,6 +13,17 @@ int main(void)
     printf("The Product      : %.2f\n", num1 * num2);
     printf("The Division     : %.2f\n", num1 / num2);
     printf("The Modulus      : %.d\n", (int)num1 % (int)num2);
+
+
+    int a =10;
+    a += 5;
+    printf("The sum: %d\n", a);
+    a-= 3;
+    printf("The difference: %d\n", a);
+    a*= 2;
+    printf("The product: %d\n", a); 
+    a/= 4;
+    printf("The division: %d\n", a);
     return 0;
 }
-    
+
