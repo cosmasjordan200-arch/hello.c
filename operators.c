@@ -12,5 +12,6 @@ int main(void)
     printf("The Difference   : %.2f\n", num1 - num2);
     printf("The Product      : %.2f\n", num1 * num2);
     printf("The Division     : %.2f\n", num1 / num2);
+    printf("The Modulus      : %.2f\n", (int)num1 % (int)num2);
     return 0;
 }
