@@ -9,5 +9,7 @@ int main(void)
 
     printf("\n--RESULTS---\n");
     printf("The Sum: %.2f\n", num1 + num2);
+    printf("The Difference: %.2f\n", num1 - num2);
+    printf("The Product: %.2f\n", num1 * num2);
     return 0;
 }
