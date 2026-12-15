@@ -8,9 +8,9 @@ int main(void)
     scanf("%f", &num2);
 
     printf("\n--RESULTS---\n");
-    printf("The Sum: %.2f\n", num1 + num2);
-    printf("The Difference: %.2f\n", num1 - num2);
-    printf("The Product: %.2f\n", num1 * num2);
-    printf("The Division: %.2f\n", num1 / num2);
+    printf("The Sum          : %.2f\n", num1 + num2);
+    printf("The Difference   : %.2f\n", num1 - num2);
+    printf("The Product      : %.2f\n", num1 * num2);
+    printf("The Division     : %.2f\n", num1 / num2);
     return 0;
 }
