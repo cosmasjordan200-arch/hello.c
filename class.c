@@ -18,7 +18,6 @@ int main(void)
     printf("Takeaway (1 = yes, 0 = no): ");
     scanf("%d", &takeaway);
 
-    /* No if needed: takeaway is 1 or 0, so takeaway * PACKING is 200 or 0 */
     rolexCost   = rolex * ROLEX_PRICE;
     eggCost     = eggs * EGG_PRICE;
     packingCost = takeaway * PACKING;
