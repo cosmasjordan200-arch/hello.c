@@ -25,11 +25,12 @@ int main(void)
     total       = rolexCost + eggCost + packingCost;
 
     printf("\n===== MAMA SARAH'S ROLEX =====\n");
-    printf("Rolex (%d x %d):      UGX %d\n", rolex, ROLEX_PRICE, rolexCost);
-    printf("Extra eggs (%d x %d): UGX %d\n", eggs, EGG_PRICE, eggCost);
-    printf("Packing:              UGX %d\n", packingCost);
+    printf("Rolex      :      UGX %d\n", rolex, ROLEX_PRICE, rolexCost);
+    printf("Extra eggs : UGX %d\n", eggs, EGG_PRICE, eggCost);
+    printf("Packing    :              UGX %d\n", packingCost);
     printf("------------------------------\n");
-    printf("TOTAL:                UGX %d\n", total);
+    printf("TOTAL      :                UGX %d\n", total);
 
     return 0;
 }
+
